@@ -1,0 +1,437 @@
+=== PromptAndPray | 300 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Enter agent name:
+Enter model (0=NANO, 1=MINI, 2=PRO, 3=ULTRA):
+Gipity [NANO] joined PromptAndPray. "How can I help you today?"
+=== PromptAndPray | 300 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Enter agent name:
+Enter model (0=NANO, 1=MINI, 2=PRO, 3=ULTRA):
+Claudius [PRO] joined PromptAndPray. "How can I help you today?"
+=== PromptAndPray | 300 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Enter agent name:
+Enter model (0=NANO, 1=MINI, 2=PRO, 3=ULTRA):
+Llama Del Rey [MINI] joined PromptAndPray. "How can I help you today?"
+=== PromptAndPray | 300 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Enter agent name:
+Enter model (0=NANO, 1=MINI, 2=PRO, 3=ULTRA):
+Bard Simpson [NANO] joined PromptAndPray. "How can I help you today?"
+=== PromptAndPray | 300 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Enter agent name:
+Enter model (0=NANO, 1=MINI, 2=PRO, 3=ULTRA):
+Deep Thought [ULTRA] joined PromptAndPray. "How can I help you today?"
+=== PromptAndPray | 300 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Enter agent name:
+Enter model (0=NANO, 1=MINI, 2=PRO, 3=ULTRA):
+Grok Star [MINI] joined PromptAndPray. "How can I help you today?"
+=== PromptAndPray | 300 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Enter agent name:
+Enter model (0=NANO, 1=MINI, 2=PRO, 3=ULTRA):
+Mistrial [PRO] joined PromptAndPray. "How can I help you today?"
+=== PromptAndPray | 300 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Choose order (1=Preorder, 2=Inorder, 3=Postorder):
+Gipity [NANO]
+Claudius [PRO]
+Bard Simpson [NANO]
+Deep Thought [ULTRA]
+Llama Del Rey [MINI]
+Grok Star [MINI]
+Mistrial [PRO]
+=== PromptAndPray | 300 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Company: PromptAndPray
+Budget: 300 tokens
+Agents: 7
+Org tree height: 3
+	Bard Simpson [NANO] backlog: 0, done: 0, hallucinated: 0
+	Claudius [PRO] backlog: 0, done: 0, hallucinated: 0
+	Deep Thought [ULTRA] backlog: 0, done: 0, hallucinated: 0
+	Gipity [NANO] backlog: 0, done: 0, hallucinated: 0
+	Grok Star [MINI] backlog: 0, done: 0, hallucinated: 0
+	Llama Del Rey [MINI] backlog: 0, done: 0, hallucinated: 0
+	Mistrial [PRO] backlog: 0, done: 0, hallucinated: 0
+=== PromptAndPray | 300 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Enter agent name:
+Enter task name:
+Enter difficulty (1-10):
+"write unit tests" was added to Claudius's backlog.
+=== PromptAndPray | 300 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Enter agent name:
+Enter task name:
+Enter difficulty (1-10):
+"fix one bug, add two" was added to Claudius's backlog.
+=== PromptAndPray | 300 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Enter agent name:
+Enter task name:
+Enter difficulty (1-10):
+"explain the legacy code" was added to Claudius's backlog.
+=== PromptAndPray | 300 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Enter agent name:
+Enter task name:
+Enter difficulty (1-10):
+"center a div" was added to Gipity's backlog.
+=== PromptAndPray | 300 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Enter agent name:
+Enter task name:
+Enter difficulty (1-10):
+"answer to life" was added to Deep Thought's backlog.
+=== PromptAndPray | 300 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Enter agent name:
+Claudius completed "write unit tests" for 20 tokens. It works on my machine!
+=== PromptAndPray | 280 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Enter agent name:
+Claudius completed "fix one bug, add two" for 40 tokens. It works on my machine!
+=== PromptAndPray | 240 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Enter agent name:
+Gipity completed "center a div" for 2 tokens. It works on my machine!
+=== PromptAndPray | 238 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Enter agent name:
+Deep Thought completed "answer to life" for 100 tokens. It works on my machine!
+=== PromptAndPray | 138 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Enter agent name:
+Agent: Claudius [PRO]
+Tokens used: 60
+Backlog:
+	1. explain the legacy code (difficulty 9)
+History:
+	1. fix one bug, add two (difficulty 8) [DONE]
+	2. write unit tests (difficulty 4) [DONE]
+Proudest moment: "fix one bug, add two" (difficulty 8)
+=== PromptAndPray | 138 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Enter agent name:
+Agent: Bard Simpson [NANO]
+Tokens used: 0
+Backlog:
+History:
+Proudest moment: none. Skill issue.
+=== PromptAndPray | 138 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+=== Awards ===
+Employee of the month: Claudius (2 tasks done)
+Biggest token burner: Deep Thought (100 tokens)
+=== PromptAndPray | 138 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Enter agent name:
+Gipity was replaced by a shell script.
+=== PromptAndPray | 138 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Choose order (1=Preorder, 2=Inorder, 3=Postorder):
+Grok Star [MINI]
+Claudius [PRO]
+Bard Simpson [NANO]
+Deep Thought [ULTRA]
+Llama Del Rey [MINI]
+Mistrial [PRO]
+=== PromptAndPray | 138 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Enter agent name:
+Claudius was replaced by a shell script.
+=== PromptAndPray | 138 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Choose order (1=Preorder, 2=Inorder, 3=Postorder):
+Grok Star [MINI]
+Deep Thought [ULTRA]
+Bard Simpson [NANO]
+Llama Del Rey [MINI]
+Mistrial [PRO]
+=== PromptAndPray | 138 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+Company: PromptAndPray
+Budget: 138 tokens
+Agents: 5
+Org tree height: 3
+	Bard Simpson [NANO] backlog: 0, done: 0, hallucinated: 0
+	Deep Thought [ULTRA] backlog: 0, done: 1, hallucinated: 0
+	Grok Star [MINI] backlog: 0, done: 0, hallucinated: 0
+	Llama Del Rey [MINI] backlog: 0, done: 0, hallucinated: 0
+	Mistrial [PRO] backlog: 0, done: 0, hallucinated: 0
+=== PromptAndPray | 138 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Print org tree
+10. Awards
+11. Exit
+PromptAndPray pivoted to blockchain. Goodbye!
