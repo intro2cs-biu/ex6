@@ -5,8 +5,7 @@ Assignment: ex6
 *******************/
 
 /*
- * Exercise 6 continues exercise 5. Start from your own ex5.c (or from the official
- * ex5 solution, published in this repository on 27 December 2026), and:
+ * Exercise 6 continues exercise 5. Start from your own ex5.c, and:
  *
  *   1. Copy that file's content into this file, below this comment.
  *   2. Replace its Company struct with the AgentNode and Company structs below.
